@@ -300,3 +300,7 @@ body:has(.overlay:not([hidden]):not(#menu-start)) #hud { visibility: hidden; }
 @media (prefers-reduced-motion: reduce) {
   *, *::before, *::after { animation: none !important; transition: none !important; }
 }
+
+/* ---------- 2026-12-11 : sombre, calme, élégant ---------- */
+:root{--ink:#131216;--ink-2:#1e1c22;--accent:#c7b2a0;--line:rgba(241,241,238,.14)}
+button,select{border-radius:8px}
